@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Barber - Inicio</title>
+  
+  <!-- Font Awesome CDN for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="header-left">
+      <a href="index.html">
+        <img src="assets/img/logo-negro.png" alt="The Barber Logo" class="logo-header">
+      </a>
+    </div>
+    
+    <!-- Hamburger toggle (mobile) -->
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="primaryNav">
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+    </button>
+
+    <div class="header-right" id="primaryNav">
+      <!-- Navigation Links -->
+      <nav>
+        <ul>
+          <li><a href="index.html">INICIO</a></li>
+          <li><a href="servicios.html">SERVICIOS</a></li>
+          <li><a href="contacto.html">CONTACTO</a></li>
+        </ul>
+      </nav>
+      
+      <!-- Social Media Buttons -->
+      <div class="social-header">
+        <a href="https://www.facebook.com" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Section -->
+  <main>
+    <!-- Hero Image (Barbería) -->
+    <div class="hero-container">
+      <img src="assets/img/barberia.jpg" alt="Barbería interior" class="hero-img">
+    </div>
+
+    <!-- Sobre Nosotros Section -->
+    <section>
+      <h2 class="section-title fade-up">SOBRE NOSOTROS</h2>
+      <p class="about-text fade-up">
+        En The Barber, ofrecemos una experiencia de aseo masculino de primer nivel, fusionando el arte clásico de la barbería con las técnicas modernas. Nuestro equipo de profesionales apasionados está dedicado a brindar cortes de cabello a medida, afeitados tradicionales con toalla caliente y un cuidado de barba inigualable. Todo en un ambiente relajado, elegante y diseñado especialmente para el hombre contemporáneo que busca resaltar su estilo único.
+      </p>
+    </section>
+
+    <!-- Nuestra Ubicación Section -->
+    <section>
+      <h2 class="section-title fade-up">NUESTRA UBICACIÓN</h2>
+      <p class="location-description fade-up">
+        Nuestro establecimiento está ubicado en el barrio Manrique central ll en la Carrera 44 # 71 - 18
+      </p>
+      
+      <!-- Google Maps Embed -->
+      <div class="map-container fade-up">
+        <iframe
+          src="https://maps.google.com/maps?q=Carrera+44+%23+71-18+Manrique+Central+II+Medell%C3%ADn+Colombia&output=embed&z=17"
+          width="100%"
+          height="460"
+          style="border:0;"
+          allowfullscreen
+          loading="lazy"
+          title="Ubicación The Barber - Carrera 44 # 71-18, Manrique, Medellín">
+        </iframe>
+      </div>
+    </section>
+
+    <!-- Diferenciales Section -->
+    <section>
+      <h2 class="section-title fade-up">DIFERENCIALES</h2>
+      
+      <div class="differentials-container">
+        <div class="differentials-grid">
+          <!-- Card 1 -->
+          <div class="differential-card fade-up">
+            <div class="differential-icon" aria-hidden="true"><i class="fa-solid fa-scissors"></i></div>
+            <h3>Técnica Profesional</h3>
+            <p>Barberos con años de experiencia en cortes modernos y clásicos, siempre adaptados al gusto y estilo del cliente.</p>
+          </div>
+          <!-- Card 2 -->
+          <div class="differential-card fade-up">
+            <div class="differential-icon" aria-hidden="true"><i class="fa-solid fa-star"></i></div>
+            <h3>Calidad Premium</h3>
+            <p>Usamos productos de alta gama para el cuidado de tu cabello y barba, garantizando resultados duraderos y de calidad.</p>
+          </div>
+          <!-- Card 3 -->
+          <div class="differential-card fade-up">
+            <div class="differential-icon" aria-hidden="true"><i class="fa-solid fa-calendar-check"></i></div>
+            <h3>Citas Puntuales</h3>
+            <p>Respetamos tu tiempo. Agenda tu cita y sé atendido sin largas esperas, de manera cómoda y organizada.</p>
+          </div>
+          <!-- Card 4 -->
+          <div class="differential-card fade-up">
+            <div class="differential-icon" aria-hidden="true"><i class="fa-solid fa-couch"></i></div>
+            <h3>Ambiente Exclusivo</h3>
+            <p>Un espacio pensado para que te sientas cómodo, relajado y bien atendido desde el momento en que llegas.</p>
+          </div>
+        </div>
+      </div>
+      
+      <!-- YouTube Video Embed -->
+      <div class="video-container fade-up">
+        <iframe 
+          src="https://www.youtube.com/embed/wcVVXUV0YUY" 
+          title="The Barber Experience" 
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+          allowfullscreen>
+        </iframe>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-bg">
+      <div class="footer-container">
+        
+        <!-- Columna 2: Logo y Tagline -->
+        <div class="footer-logo-section">
+          <a href="index.html">
+            <img src="assets/img/logo-blanco.png" alt="The Barber Logo Blanco" class="logo-footer">
+          </a>
+        </div>
+        
+        <!-- Columna 3: Redes Sociales -->
+        <div class="footer-socials">
+          <a href="https://www.facebook.com" target="_blank" class="footer-social" aria-label="Facebook">
+            <i class="fa-brands fa-facebook-f"></i>
+          </a>
+          <a href="https://www.instagram.com" target="_blank" class="footer-social" aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+        </div>
+
+      </div>
+      
+      <!-- Derechos Reservados -->
+      <p class="footer-copyright">© Copyright The barber - 2026. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/573000000000?text=Hola,%20quiero%20programar%20una%20cita%20en%20The%20barber" class="whatsapp-floater" target="_blank" aria-label="Contacto por WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- Custom JavaScript -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

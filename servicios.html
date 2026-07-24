@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Barber - Servicios</title>
+  
+  <!-- Font Awesome CDN for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="header-left">
+      <a href="index.html">
+        <img src="assets/img/logo-negro.png" alt="The Barber Logo" class="logo-header">
+      </a>
+    </div>
+    
+    <!-- Hamburger toggle (mobile) -->
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="primaryNav">
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+    </button>
+
+    <div class="header-right" id="primaryNav">
+      <!-- Navigation Links -->
+      <nav>
+        <ul>
+          <li><a href="index.html">INICIO</a></li>
+          <li><a href="servicios.html">SERVICIOS</a></li>
+          <li><a href="contacto.html">CONTACTO</a></li>
+        </ul>
+      </nav>
+      
+      <!-- Social Media Buttons -->
+      <div class="social-header">
+        <a href="https://www.facebook.com" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Section -->
+  <main>
+    <section class="services-section">
+      <h2 class="section-title fade-up">NUESTROS SERVICIOS</h2>
+      
+      <!-- Services Grid -->
+      <div class="services-grid">
+        
+        <!-- Card 1 (Cabello) -->
+        <div class="service-card fade-up">
+          <!-- Title ABOVE the image -->
+          <div class="service-card-title">
+            <h3>CABELLO</h3>
+          </div>
+          <!-- Image -->
+          <div class="service-img-wrapper">
+            <img src="assets/img/imagen-carta-1.jpg" alt="Corte de cabello" class="service-img">
+          </div>
+          <!-- Content below -->
+          <div class="service-card-content">
+            <p class="service-description">Con tijera o máquina, a gusto del cliente</p>
+            <p class="service-price">$15.000</p>
+          </div>
+        </div>
+
+        <!-- Card 2 (Barba) -->
+        <div class="service-card fade-up">
+          <!-- Title ABOVE the image -->
+          <div class="service-card-title">
+            <h3>BARBA</h3>
+          </div>
+          <!-- Image -->
+          <div class="service-img-wrapper">
+            <img src="assets/img/imagen-carta-2.jpg" alt="Perfilado de barba" class="service-img">
+          </div>
+          <!-- Content below -->
+          <div class="service-card-content">
+            <p class="service-description">Corte y diseño profesional de barba</p>
+            <p class="service-price">$12.000</p>
+          </div>
+        </div>
+
+        <!-- Card 3 (Cabello + Barba) -->
+        <div class="service-card fade-up">
+          <!-- Title ABOVE the image -->
+          <div class="service-card-title">
+            <h3>CABELLO + BARBA</h3>
+          </div>
+          <!-- Image -->
+          <div class="service-img-wrapper">
+            <img src="assets/img/imagen-carta-3.jpg" alt="Corte de cabello y cuidado de barba" class="service-img">
+          </div>
+          <!-- Content below -->
+          <div class="service-card-content">
+            <p class="service-description">Paquete completo de cabello y barba</p>
+            <p class="service-price">$20.000</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-bg">
+      <div class="footer-container">
+        
+        <!-- Columna 2: Logo y Tagline -->
+        <div class="footer-logo-section">
+          <a href="index.html">
+            <img src="assets/img/logo-blanco.png" alt="The Barber Logo Blanco" class="logo-footer">
+          </a>
+        </div>
+        
+        <!-- Columna 3: Redes Sociales -->
+        <div class="footer-socials">
+          <a href="https://www.facebook.com" target="_blank" class="footer-social" aria-label="Facebook">
+            <i class="fa-brands fa-facebook-f"></i>
+          </a>
+          <a href="https://www.instagram.com" target="_blank" class="footer-social" aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+        </div>
+
+      </div>
+      
+      <!-- Derechos Reservados -->
+      <p class="footer-copyright">© Copyright The barber - 2026. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/573000000000?text=Hola,%20quiero%20programar%20una%20cita%20en%20The%20barber" class="whatsapp-floater" target="_blank" aria-label="Contacto por WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- Custom JavaScript -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

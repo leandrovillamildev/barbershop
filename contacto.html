@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Barber - Contacto</title>
+  
+  <!-- Font Awesome CDN for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/styles.css">
+
+  <!-- EmailJS SDK -->
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="header-left">
+      <a href="index.html">
+        <img src="assets/img/logo-negro.png" alt="The Barber Logo" class="logo-header">
+      </a>
+    </div>
+    
+    <!-- Hamburger toggle (mobile) -->
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="primaryNav">
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+    </button>
+
+    <div class="header-right" id="primaryNav">
+      <!-- Navigation Links -->
+      <nav>
+        <ul>
+          <li><a href="index.html">INICIO</a></li>
+          <li><a href="servicios.html">SERVICIOS</a></li>
+          <li><a href="contacto.html">CONTACTO</a></li>
+        </ul>
+      </nav>
+      
+      <!-- Social Media Buttons -->
+      <div class="social-header">
+        <a href="https://www.facebook.com" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Section -->
+  <main>
+    <section class="contact-section">
+      <h2 class="section-title fade-up">CONTÁCTANOS</h2>
+      
+      <p class="contact-intro fade-up">
+        Si quieres enviarnos una pregunta o queja y si es el caso programar una cita, llena el siguiente formulario. Si quieres programar una cita, en el apartado de mensaje dinos que día y a qué hora vas a programarla y con gusto te atenderemos. También puedes comunicarte con nosotros dando click en el botón flotante de WhatsApp y manda tu información como se requiere en el formulario.
+      </p>
+
+      <!-- Contact Form -->
+      <form id="form" class="contact-form fade-up" novalidate>
+        
+        <!-- Nombres -->
+        <div class="form-group">
+          <input type="text" id="nombre" name="nombre" placeholder="Nombres" required>
+        </div>
+
+        <!-- Apellidos -->
+        <div class="form-group">
+          <input type="text" id="apellido" name="apellido" placeholder="Apellidos" required>
+        </div>
+
+        <!-- Email -->
+        <div class="form-group">
+          <input type="email" id="email" name="email" placeholder="Email" required>
+        </div>
+
+        <!-- Teléfono -->
+        <div class="form-group">
+          <input type="tel" id="telefono" name="telefono" placeholder="Teléfono" required>
+        </div>
+
+        <!-- Mensaje -->
+        <div class="form-group">
+          <textarea id="mensaje" name="mensaje" placeholder="Mensaje: Escribe aquí tu consulta o detalles de la cita (especifica día y hora)" required></textarea>
+        </div>
+
+        <!-- Submit Button -->
+        <button type="submit" id="button" class="btn-submit">Enviar</button>
+
+        <!-- Feedback Messages -->
+        <div id="formMessage" class="form-message"></div>
+        
+      </form>
+
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-bg">
+      <div class="footer-container">
+        
+        <!-- Columna 2: Logo y Tagline -->
+        <div class="footer-logo-section">
+          <a href="index.html">
+            <img src="assets/img/logo-blanco.png" alt="The Barber Logo Blanco" class="logo-footer">
+          </a>
+        </div>
+        
+        <!-- Columna 3: Redes Sociales -->
+        <div class="footer-socials">
+          <a href="https://www.facebook.com" target="_blank" class="footer-social" aria-label="Facebook">
+            <i class="fa-brands fa-facebook-f"></i>
+          </a>
+          <a href="https://www.instagram.com" target="_blank" class="footer-social" aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+        </div>
+
+      </div>
+      
+      <!-- Derechos Reservados -->
+      <p class="footer-copyright">© Copyright The barber - 2026. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/573000000000?text=Hola,%20quiero%20programar%20una%20cita%20en%20The%20barber" class="whatsapp-floater" target="_blank" aria-label="Contacto por WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- Custom JavaScript -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
